@@ -10,14 +10,27 @@ app_file: app.py
 pinned: false
 ---
 
+<div align="center">
+
 # Agentic arXiv Creator
 
-> **A multi-agent AI system that discovers, evaluates, and ranks arXiv papers — then generates LinkedIn posts from top findings. Powered by Anthropic Claude and LangGraph.**
+**A multi-agent AI system that discovers, evaluates, and ranks arXiv papers — then generates LinkedIn posts from top findings. Powered by Anthropic Claude and LangGraph.**
 
-[![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue.svg)](https://www.python.org/downloads/)
-[![Anthropic Claude](https://img.shields.io/badge/LLM-Anthropic%20Claude-orange.svg)](https://www.anthropic.com/)
-[![LangGraph](https://img.shields.io/badge/orchestration-LangGraph-green.svg)](https://github.com/langchain-ai/langgraph)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+![Python](https://img.shields.io/badge/python-3.11%20%7C%203.12-3776ab?logo=python&logoColor=white)
+![Anthropic Claude](https://img.shields.io/badge/LLM-Anthropic%20Claude-d97757?logo=anthropic&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1.1-1c3c3c?logo=langchain&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1.2-1c3c3c?logo=langchain&logoColor=white)
+![Gradio](https://img.shields.io/badge/Gradio-5.38%2B-f97316?logo=gradio&logoColor=white)
+![arXiv](https://img.shields.io/badge/source-arXiv%20API-b31b1b?logo=arxiv&logoColor=white)
+![Tavily](https://img.shields.io/badge/search-Tavily-4b5563)
+
+[Overview](#overview) · [Architecture](#architecture) · [LinkedIn pipeline](#linkedin-post-creator-pipeline) · [Rubrics](#evaluation-rubrics-domain) · [Setup](#setup) · [Usage](#usage) · [Tech stack](#tech-stack)
+
+| 2 | 4 | 4 | 10 |
+|:---:|:---:|:---:|:---:|
+| multi-agent pipelines | evaluation domains | LinkedIn agents | weighted criteria per rubric |
+
+</div>
 
 ---
 
@@ -380,3 +393,11 @@ Agentic_arXiv_creator/
 ## License
 
 MIT
+
+---
+
+<div align="center">
+
+**Author:** Alan Vazquez, CFA ([@alanvaa06](https://github.com/alanvaa06))
+
+</div>
